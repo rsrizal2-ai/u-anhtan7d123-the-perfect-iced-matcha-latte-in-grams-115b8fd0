@@ -11,7 +11,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 //   never dulls the matcha; spoon-back pour gives the layered look.
 // - One sharp tip: 75°C water, never boiling, for sweetness and colour.
 const entry =
-  "Iced Matcha Latte (1 glass, 374g; ratio 1:15:45): Sift 4g ceremonial matcha. Whisk it with 20g water at 75°C into a smooth paste, add 40g more 75°C water, then whisk in fast W strokes for 20 seconds to a fine foam. Fill a glass with 120g ice, 180g cold milk and 10g honey; stir. Float the matcha slowly over a spoon's back for clean layers. Tip: 75°C, never boiling—hotter water turns ceremonial matcha bitter and dull. Stir and drink cold.";
+  "Iced Matcha Latte (1 glass, 374g; ratio 1:15:45): Sift 4g ceremonial matcha. Whisk it with 20g water at 75°C into a smooth paste, add 40g more 75°C water, then whisk in fast W strokes for 20 seconds to a fine foam. Fill a glass with 120g ice, 180g cold milk and 10g honey; stir 5 seconds to chill and dissolve the honey. Float the matcha slowly over a spoon's back for clean layers. Tip: 75°C, never boiling—hotter water makes it bitter and dull. Stir, drink cold.";
 
 // Gate: the entry must be 1-500 characters and carry the brief's essentials.
 const required = ["4g ceremonial matcha", "75°C", "180g cold milk", "10g honey", "120g ice"];
